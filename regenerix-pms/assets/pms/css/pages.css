@@ -1,0 +1,9 @@
+/* Page-specific styles */
+.rla-page-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+.rla-page-header h1 { font-size:24px; font-weight:600; color:var(--rla-text); }
+.rla-page-actions { display:flex; gap:12px; }
+.rla-filters { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:16px; align-items:center; }
+.rla-settings-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:16px; }
+.rla-report-results { background:var(--rla-surface); border-radius:var(--rla-radius); box-shadow:var(--rla-shadow); padding:24px; min-height:200px; }
+.rla-report-results table { width:100%; border-collapse:collapse; margin-top:16px; }
+.rla-report-results th, .rla-report-results td { padding:10px 12px; border-bottom:1px solid var(--rla-border); text-align:left; }
